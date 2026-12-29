@@ -7,7 +7,7 @@ I'm a mobile developer. I build Android apps with **Kotlin and Jetpack Compose**
 | Project | What it is | Built with |
 |---|---|---|
 | [**CityWeather**](https://github.com/GurbaniWorldWide/CityWeather-Compose) | Weather app with live city search and a seven-day forecast | Kotlin, Compose, Retrofit, coroutines |
-| [**ExpenseTracker**](https://github.com/GurbaniWorldWide/ExpenseTracker-Compose) | Offline expense tracker that reads receipts with on-device AI | Kotlin, Compose, Room, ML Kit |
+| [**ExpenseTracker**](https://github.com/GurbaniWorldWide/ExpenseTracker-Compose) | Offline expense tracker with budgets, fingerprint lock and on-device AI receipt scanning | Kotlin, Compose, Room, ML Kit |
 | [**FocusTimer**](https://github.com/GurbaniWorldWide/FocusTimer-SwiftUI) | Pomodoro timer for iPhone and iPad | Swift, SwiftUI, Swift Package Manager |
 | [**HabitStreak**](https://github.com/GurbaniWorldWide/HabitStreak-ReactNative) | Habit tracker with streaks that works offline | React Native, Expo, TypeScript |
 | [**NotesSync API**](https://github.com/GurbaniWorldWide/NotesSync-API) | Backend that syncs notes between devices and detects conflicts | TypeScript, Express, SQLite |
